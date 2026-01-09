@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data (keep only small examples)
+data/raw/
+data/processed/
+*.csv
+
+# Allow example CSVs
+!data/examples/*.csv
+
+# Figures / exports (optional)
+poster/figures/
